@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hand Gesture Recognition</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">Hand Gesture Recognition</h1>
+    <p class="subtitle">AI-powered real-time hand gesture detection with emoji overlay</p>
+
+    <div class="gesture-section">
+      <div class="video-container">
+        <video id="gesture-video" autoplay playsinline muted></video>
+        <canvas id="gesture-canvas"></canvas>
+        <div id="emoji-overlay"></div>
+      </div>
+
+      <div class="controls">
+        <button id="start-webcam">Start Webcam</button>
+        <button id="stop-webcam">Stop Webcam</button>
+      </div>
+
+      <div class="result">
+        <h2 id="gesture-label"></h2>
+        <div class="confidence-bar">
+          <div id="gesture-confidence-bar"></div>
+        </div>
+        <p id="gesture-confidence-text"></p>
+      </div>
+    </div>
+  </div>
+
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
